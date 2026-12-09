@@ -14,7 +14,7 @@ export const sectionNav = [
 ];
 
 export const work = [
-  { name: "CloudAct CPA", href: "https://cloudact.ca/", note: "testing and developing ai agents" },
+  { name: "Katalyze AI", href: "https://www.katalyzeai.com/", note: "full-stack swe & agent workflows" },
   { name: "WATonomous", href: "https://www.watonomous.ca/", note: "robotics and AI software design for autonomous vehicles" },
   { name: "github", href: "https://github.com/rayyanshuda", note: "miscellaneous projects" },
   { name: "systems design engineering @ uwaterloo", href: "https://uwaterloo.ca/systems-design-engineering/", note: "undergraduate studies" },
